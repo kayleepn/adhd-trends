@@ -2,7 +2,13 @@
 title: "Change point analysis of ADHD prescribing activity"
 author:
   - Kaylee Poon
-format: html
+format:
+  html:
+    toc: false
+    toc-location: body
+execute:
+  message: false
+  warning: false
 ---
 # Overview
 This analysis uses the `segmented` R package to conduct change point analysis on the rate of change of ADHD prescribing or medicine issuing activity. The aim is to identify when significant changes in ADHD medication prescribing or issuing occur. 
@@ -215,7 +221,7 @@ coef_gp_nw <- data.frame(
 # Need to calculate Newey-West SE to calculate 95%CIs for predicted values
 # Extract model matrix
 gp_mod_matrix <- model.matrix(gp_all_log_model)
-View(as.data.frame(gp_mod_matrix))
+glimpse(as.data.frame(gp_mod_matrix))
 # Mostly 0s and 1s and looks as expected
 
 # Check that ncol of model matrix matches nrow NW variance matrix, important for matrix multiplication step
@@ -510,7 +516,7 @@ Predicted values for model with COVID-19 dummies:
 # Need to calculate Newey-West SE to calculate 95%CIs
 # Extract model matrix
 scmd_covid_mod_matrix <- model.matrix(scmd_covid_model)
-View(as.data.frame(scmd_covid_mod_matrix))
+glimpse(as.data.frame(scmd_covid_mod_matrix))
 # Mostly 0s and 1s and looks as expected
 
 # Check that ncol of model matrix matches nrow NW variance matrix, important for matrix multiplication step

@@ -7,4 +7,8 @@ output/openprescribing/adhd_gp_prescribing_bnf.parquet
 output/openprescribing/adhd_gp_prescribing_chemical.parquet
 output/web-openprescribing-hospitals/*.csv
 openprescribing/oph_web_data/analysis_2026-03-13.zip
-*_cache/
+analysis/adhd_dx_coding_results_cache/html/set-up_05d06990329a8b11dea338f73e0e1740.rdx
+.gitignore
+.gitignore
+analysis/adhd_dx_coding_results_cache/html/set-up_05d06990329a8b11dea338f73e0e1740.rdb
+analysis/adhd_dx_coding_results_cache/html/set-up_05d06990329a8b11dea338f73e0e1740.RData
